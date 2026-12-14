@@ -15,10 +15,15 @@ Logged-In Host: win-3450
 Employee: M. Ascot, CEO 
 
 Reason for Classifying as True Positive:
+
 The Parent Process was initiated from powershell.exe, from a normally benign Windows process (nslookup.exe), and created a process the encoded sub-domain is highly suspicious “haz4rdw4re.io” 
 “UEsDBBQ” prefix sequence is consistent with the beginning of the ZIP archive signature after decoding. The url “haz4rdw4re.io” is also associated with documented DNS exfiltration scenarios.
 
-Reason for Escalating the Alert: High probability that the host machine may be impacted and would need to be immediately isolated.
+Reason for Escalating the Alert: 
+
+High probability that the host machine may be impacted and would need to be immediately isolated.
+
+
 Recommended Remediation Actions:
 
 - Escalate to the incident response team.
@@ -30,7 +35,10 @@ Recommended Remediation Actions:
 
 
 List of Attack Indicators:
-Possible LOL-Bin indicator, as parent process (powershell.exe) initiated nslookup.exe to execute a data exfiltration process.
-Windows process (nslookup.exe), and created a process the encoded sub-domain is highly suspicious “haz4rdw4re.io” 
-“UEsDBBQ” prefix sequence at the beginning of the ZIP archive;
-sub-domain is highly suspicious “haz4rdw4re.io”; words "exfiltration" as part of process working directory (downloads) indicate potential compromise
+
+
+- Possible LOL-Bin indicator, as parent process (powershell.exe) initiated nslookup.exe to execute a data exfiltration process.
+- Windows process (nslookup.exe), and created a process the encoded sub-domain is highly suspicious “haz4rdw4re.io” 
+- “UEsDBBQ” prefix sequence at the beginning of the ZIP archive;
+- sub-domain is highly suspicious “haz4rdw4re.io”;
+- "exfiltration" as part of process working directory (downloads) indicate potential compromise
