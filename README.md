@@ -8,8 +8,9 @@ Data Exfiltration Case Report
 
 
 Time of activity: 12/13/2026 23:02:11.650
+
 List of Affected Entities:
-Logged-In Host:  win-3450
+Logged-In Host: win-3450
 
 Employee: M. Ascot, CEO 
 
